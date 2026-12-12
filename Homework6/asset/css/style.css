@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  padding: 20px 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+
+.bg-green { background-color: #0d8a6a; }
+.bg-yellow { background-color: #fada43; }
+.bg-red { background-color: #c84131; }
+.bg-teal { background-color: #129d7e; }
+.bg-navy { background-color: #0d2159; }
+.bg-bright-red { background-color: #e63926; }
+.bg-orange { background-color: #eb8c34; }
+.bg-black { background-color: #111111; }
+.bg-white { background-color: #ffffff; }
+
+
+.top-bar {
+  display: flex;
+  height: 60px;
+  width: 100%;
+}
+.header-left { flex: 1.5; }
+.header-mid { flex: 3; }
+.header-main { flex: 6; }
+.header-right { flex: 1; }
+
+
+.row {
+  display: flex;
+  width: 100%;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+
+.row-1 {
+  height: 280px;
+}
+
+
+.row-2, .row-3 {
+  height: 180px;
+}
+
+
+.divider-blue {
+  width: 15px;
+  background-color: #1d5ec4;
+}
+
+.divider-green {
+  width: 15px;
+  background-color: #11c038;
+}
+
+
+.row-4 {
+  height: 180px;
+  padding: 15px;
+  gap: 15px;
+}
+
+.card {
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}

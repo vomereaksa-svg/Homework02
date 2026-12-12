@@ -1,0 +1,95 @@
+<!-- Booking Section -->
+  <section id="booking" class="bg-light py-5">
+    <div class="container">
+      <h2 class="h4 fw-bold mb-3">កក់ដំណើរកម្សាន្ត ឬកន្លែងស្នាក់នៅ</h2>
+      <form id="bookingForm" class="row g-3 bg-white p-4 rounded-3 shadow-sm">
+        <div class="col-md-6">
+          <label class="form-label">ឈ្មោះអ្នកកក់</label>
+          <input type="text" id="bName" class="form-control" placeholder="បញ្ចូលឈ្មោះរបស់អ្នក" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">លេខទូរស័ព្ទ</label>
+          <input type="tel" id="bPhone" class="form-control" placeholder="ឧទាហរណ៍៖ 012 345 678" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">គោលដៅ</label>
+          <select id="bPlace" class="form-select">
+            <option value="សៀមរាប">សៀមរាប</option>
+            <option value="កំពត">កំពត</option>
+            <option value="ព្រះសីហនុ / កោះរ៉ុង">ព្រះសីហនុ / កោះរ៉ុង</option>
+            <option value="មណ្ឌលគិរី">មណ្ឌលគិរី</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">ថ្ងៃចូល</label>
+          <input type="date" id="bCheckIn" class="form-control" required>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">ថ្ងៃចេញ</label>
+          <input type="date" id="bCheckOut" class="form-control" required>
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-danger">បញ្ជាក់ការកក់</button>
+        </div>
+      </form>
+      <div id="bMessage" class="alert alert-success mt-3 d-none"></div>
+    </div>
+  </section>
+
+  <!-- Dark Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <h5 class="fw-bold">កម្ពុជាដើរលេង</h5>
+          <p class="small text-secondary mb-0">គំរូវេបសាយសម្រាប់ស្វែងរកទីកន្លែងកម្សាន្ត និងកក់ដំណើរ/កន្លែងស្នាក់នៅ។</p>
+        </div>
+        <div class="col-md-3">
+          <h6 class="fw-bold">តំណភ្ជាប់</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#hero" class="text-secondary text-decoration-none">ទំព័រដើម</a></li>
+            <li><a href="#featured" class="text-secondary text-decoration-none">កន្លែងពេញនិយម</a></li>
+            <li><a href="#booking" class="text-secondary text-decoration-none">កក់ឥឡូវនេះ</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h6 class="fw-bold">ទំនាក់ទំនង</h6>
+          <p class="small text-secondary mb-0">អ៊ីមែល៖ info@example.com<br>ទូរស័ព្ទ៖ 012 000 000</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function filterPlaces() {
+      const keyword = document.getElementById("searchInput").value.trim().toLowerCase();
+      const items = document.querySelectorAll(".place-item");
+      items.forEach(item => {
+        const name = item.getAttribute("data-name").toLowerCase();
+        item.classList.toggle("d-none", keyword !== "" && !name.includes(keyword));
+      });
+    }
+
+    function resetFilter() {
+      document.getElementById("searchInput").value = "";
+      document.querySelectorAll(".place-item").forEach(item => item.classList.remove("d-none"));
+    }
+
+    function selectPlace(placeName) {
+      document.getElementById("bPlace").value = placeName;
+    }
+
+    document.getElementById("bookingForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("bName").value;
+      const place = document.getElementById("bPlace").value;
+      const checkIn = document.getElementById("bCheckIn").value;
+      const msg = document.getElementById("bMessage");
+
+      msg.classList.remove("d-none");
+      msg.textContent = អរគុណ ${name}! ការកក់របស់អ្នកទៅ «${place}» នៅថ្ងៃទី ${checkIn} ត្រូវបានទទួលរួចរាល់។;
+    });
+  </script>
+</body>
+</html>

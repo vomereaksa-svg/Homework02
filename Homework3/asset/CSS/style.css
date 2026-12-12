@@ -1,0 +1,191 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    background-color: #72d6a1; /* ពណ៌បៃតងស្រាល */
+    padding: 20px;
+    color: #0c2b4e;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+header div {
+    width: 80px;
+    height: 80px;
+    background-color: #fca34d; /* ប្រអប់ពណ៌ទឹកក្រូច */
+    margin-top: 15px;
+}
+
+
+nav {
+    background-color: #2c3842; /* ពណ៌ខ្មៅ/ប្រផេះចាស់ */
+    padding: 12px 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: underline;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+/* 3. Featured Banner Section */
+.banner, section:nth-of-type(1) {
+    background-color: #fdf6ec; /* ពណ៌លឿងស្រាល */
+    padding: 20px;
+}
+
+section:nth-of-type(1) h2 {
+    color: #4b6a8a;
+    margin-top: 0;
+}
+
+section:nth-of-type(1) div {
+    background-color: #92caea; /* ប្រអប់ពណ៌ខៀវស្រាល */
+    height: 50px;
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* 4. Product Showcase Section */
+section:nth-of-type(2) {
+    background-color: #eb5e34; /* ពណ៌ទឹកក្រូចចាស់ */
+    color: white;
+    padding: 20px;
+}
+
+section:nth-of-type(2) h2 {
+    color: white;
+    margin-top: 0;
+}
+
+section:nth-of-type(2) div {
+    background-color: #ffa375; /* ប្រអប់ផ្ទុក pictuer ពណ៌ទឹកក្រូចស្រាល */
+    padding: 15px;
+    width: fit-content;
+    margin-top: 15px;
+}
+
+section:nth-of-type(2) img {
+    width: 150px;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* 5. Product Detail Section */
+section:nth-of-type(3) {
+    background-color: #eb5e34;
+    color: white;
+    padding: 0 20px 20px 20px;
+}
+
+section:nth-of-type(3) h2 {
+    color: #f7b244;
+    margin-top: 0;
+}
+
+section:nth-of-type(3) div {
+    margin-top: 15px;
+}
+
+section:nth-of-type(3) div div:nth-child(1) {
+    width: 120px;
+    height: 40px;
+    background-color: #f2994a;
+}
+
+section:nth-of-type(3) div div:nth-child(2) {
+    width: 160px;
+    height: 40px;
+    background-color: #f2c94c;
+}
+
+section:nth-of-type(3) div div:nth-child(3) {
+    width: 200px;
+    height: 40px;
+    background-color: #ffe600;
+}
+
+/* 6. My Info Section */
+section:nth-of-type(4) {
+    background-color: #1bb982; /* ពណ៌បៃតង */
+    color: white;
+    padding: 20px;
+}
+
+section:nth-of-type(4) h2 {
+    color: white;
+    margin-top: 0;
+}
+
+section:nth-of-type(4) div {
+    background-color: #4ed8a7;
+    padding: 10px;
+    width: fit-content;
+    margin-top: 15px;
+}
+
+section:nth-of-type(4) img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+/* 7. My Contact Section */
+section:nth-of-type(5) {
+    background-color: #ba6827; /* ពណ៌ស្វាយ/ត្នោត */
+    background: #bd62a6;
+    color: white;
+    padding: 20px;
+}
+
+section:nth-of-type(5) h2 {
+    color: white;
+    margin-top: 0;
+}
+
+form div {
+    margin-bottom: 10px;
+}
+
+input, textarea {
+    width: 80%;
+    max-width: 500px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    display: block;
+    margin-bottom: 5px;
+}
+
+button {
+    background-color: #2ed573; /* ប៊ូតុង Submit ពណ៌បៃតង */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* 8. Footer Section */
+footer {
+    background-color: #1241d1; /* ពណ៌ខៀវចាស់ */
+    color: #ff6b81;
+    padding: 20px;
+}
+
+footer h2 {
+    color: #ff4757;
+    margin: 0 0 10px 0;
+}
+
+footer p {
+    color: white;
+    margin: 0;
+}
